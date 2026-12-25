@@ -6,6 +6,16 @@ I'm a software engineer at TeamViewer, where I design and build features from th
 
 **Find me on:** [LinkedIn](https://www.linkedin.com/in/theodoros-bakolas)
 
+## What I build at TeamViewer
+
+I joined as an intern in 2022 and became a Software Engineer in 2025. These features are live, and TeamViewer describes them publicly:
+
+- **Moving over a million devices:** I designed and led the automatic migration to TeamViewer's new device management system. It runs in the background, so customers can keep working. [How it works](https://www.teamviewer.com/en/global/support/knowledge-base/teamviewer-remote/devices/automatic-device-migration-explained/)
+- **Bookmarked devices:** I designed the next step, which moves saved devices with their names, descriptions and passwords. [What is kept](https://www.teamviewer.com/en/global/support/knowledge-base/teamviewer-remote/devices/the-new-device-management-system-explained/)
+- **Company-wide settings:** I led the work that lets admins turn off chat and marketing messages for their whole company. [Release notes](https://community.teamviewer.com/English/kb/articles/110304-product-updates-august-2026)
+
+Built with C#, C++, TypeScript and React.
+
 ## A neural network that animates 3D characters
 
 <a href="https://github.com/TheodorosBakolas/realtime-motion-synthesis-unity"><img alt="Three armoured characters walking, jumping and turning in the Unity app, next to the sliders that mix their movements" src="images/demo.webp" width="100%"></a>
