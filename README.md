@@ -53,4 +53,26 @@ Written in plain Java, with no machine learning libraries. It learns four classe
 A tangled Java application, cleaned up with design patterns and tested with JUnit. For the <a href="https://www.cse.uoi.gr/course/software-engineering-ii/?lang=en">Software Development II</a> course.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/TheodorosBakolas/cimple-compiler"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/compiler-dark.webp">
+  <img alt="A line of a small program, and the eight MIPS instructions the compiler writes for it" src="images/compiler-light.webp" width="100%">
+</picture></a>
+<br>
+<b><a href="https://github.com/TheodorosBakolas/cimple-compiler">A compiler from scratch</a></b>
+<br>
+Written in plain Python. It turns programs in a small teaching language into MIPS assembly, and is tested with random programs. For the <a href="https://www.cse.uoi.gr/course/compilers/?lang=en">Compilers</a> course.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/TheodorosBakolas/course-management-app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/course-app-dark.webp">
+  <img alt="A chart of the grades of a course, next to a table with the average, median and other statistics" src="images/course-app-light.webp" width="100%">
+</picture></a>
+<br>
+<b><a href="https://github.com/TheodorosBakolas/course-management-app">Course management app</a></b>
+<br>
+A web app where teachers keep courses, students and grades, and see statistics. Built with Spring Boot, in a team of two. For the <a href="https://www.cse.uoi.gr/course/software-engineering/?lang=en">Software Engineering</a> course.
+</td>
+</tr>
 </table>
