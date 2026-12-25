@@ -40,7 +40,7 @@ Built with PyTorch, ONNX, Unity and C#. **[See the project](https://github.com/T
 <br>
 <b><a href="https://github.com/TheodorosBakolas/MLP-kMeans">Neural network from scratch</a></b>
 <br>
-Written in plain Java, with no machine learning libraries. It learns four classes from noisy examples, and k-means finds groups in unlabeled data.
+Written in plain Java, with no machine learning libraries. It learns four classes from noisy examples, and k-means finds groups in unlabeled data. For the [Computational Intelligence](https://www.cse.uoi.gr/course/computational-intelligence/?lang=en) course.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/TheodorosBakolas/RefactoringOfJAVASoftware"><picture>
@@ -50,7 +50,7 @@ Written in plain Java, with no machine learning libraries. It learns four classe
 <br>
 <b><a href="https://github.com/TheodorosBakolas/RefactoringOfJAVASoftware">Refactoring a LaTeX editor</a></b>
 <br>
-A tangled Java application, cleaned up with design patterns and tested with JUnit.
+A tangled Java application, cleaned up with design patterns and tested with JUnit. For the [Software Development II](https://www.cse.uoi.gr/course/software-engineering-ii/?lang=en) course.
 </td>
 </tr>
 </table>
