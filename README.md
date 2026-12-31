@@ -35,7 +35,7 @@ Built with PyTorch, ONNX, Unity and C#. **[See the project](https://github.com/T
 <td width="50%" valign="top">
 <a href="https://github.com/TheodorosBakolas/MLP-kMeans"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/neural-network-dark.webp">
-  <img alt="Noisy examples on the left, and the four areas the network learned from them on the right" src="images/neural-network-light.webp" width="100%">
+  <img alt="Animation: noisy examples on the left, and on the right the map the network learns from them, until it gets 97% of new points right" src="images/neural-network-light.webp" width="100%">
 </picture></a>
 <br>
 <b><a href="https://github.com/TheodorosBakolas/MLP-kMeans">Neural network from scratch</a></b>
